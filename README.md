@@ -55,9 +55,9 @@ I'm **Samudyatha K Bhat**, a BCA student at **Chanakya University, Bengaluru**, 
 
 <p><strong>Programming Languages</strong></p>
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=py%2Cts%2Cjs%2Cjava%2Chtml%2Ccss%2Cbash%2Cpowershell%2Cmarkdown&theme=dark" />
-  <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=py%2Cts%2Cjs%2Cjava%2Chtml%2Ccss%2Cbash%2Cpowershell%2Cmarkdown&theme=light" />
-  <img height="42" src="https://skillicons.dev/icons?i=py%2Cts%2Cjs%2Cjava%2Chtml%2Ccss%2Cbash%2Cpowershell%2Cmarkdown&theme=dark" alt="Python, TypeScript, JavaScript, Java, HTML, CSS, Bash, PowerShell, Markdown" />
+  <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=py%2Cts%2Cjs%2Cjava&theme=dark" />
+  <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=py%2Cts%2Cjs%2Cjava&theme=light" />
+  <img height="42" src="https://skillicons.dev/icons?i=py%2Cts%2Cjs%2Cjava&theme=dark" alt="Python, TypeScript, JavaScript, Java" />
 </picture>
 
 <p><strong>Frontend</strong></p>
@@ -69,37 +69,41 @@ I'm **Samudyatha K Bhat**, a BCA student at **Chanakya University, Bengaluru**, 
 
 <p><strong>Backend</strong></p>
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=fastapi%2Cdjango%2Cflask%2Cnodejs%2Cexpress&theme=dark" />
-  <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=fastapi%2Cdjango%2Cflask%2Cnodejs%2Cexpress&theme=light" />
-  <img height="42" src="https://skillicons.dev/icons?i=fastapi%2Cdjango%2Cflask%2Cnodejs%2Cexpress&theme=dark" alt="FastAPI, Django, Flask, Node.js, Express" />
+  <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=fastapi%2Cdjango%2Cnodejs%2Cexpress&theme=dark" />
+  <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=fastapi%2Cdjango%2Cnodejs%2Cexpress&theme=light" />
+  <img height="42" src="https://skillicons.dev/icons?i=fastapi%2Cdjango%2Cnodejs%2Cexpress&theme=dark" alt="FastAPI, Django, Node.js, Express" />
 </picture>
 
 <p><strong>AI &amp; Machine Learning</strong></p>
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=pytorch%2Csklearn&theme=dark" />
-  <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=pytorch%2Csklearn&theme=light" />
-  <img height="42" src="https://skillicons.dev/icons?i=pytorch%2Csklearn&theme=dark" alt="PyTorch, scikit-learn" />
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/icons/langgraph-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="./assets/icons/langgraph-light.svg" />
+  <img height="42" src="./assets/icons/langgraph-dark.svg" alt="LangGraph" />
+</picture>&nbsp;<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=sklearn&theme=dark" />
+  <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=sklearn&theme=light" />
+  <img height="42" src="https://skillicons.dev/icons?i=sklearn&theme=dark" alt="scikit-learn" />
 </picture>
 
 <p><strong>Databases</strong></p>
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=postgres%2Csupabase%2Cmysql%2Cmongodb%2Cdynamodb%2Csqlite%2Cfirebase&theme=dark" />
-  <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=postgres%2Csupabase%2Cmysql%2Cmongodb%2Cdynamodb%2Csqlite%2Cfirebase&theme=light" />
-  <img height="42" src="https://skillicons.dev/icons?i=postgres%2Csupabase%2Cmysql%2Cmongodb%2Cdynamodb%2Csqlite%2Cfirebase&theme=dark" alt="PostgreSQL, Supabase, MySQL, MongoDB, DynamoDB, SQLite, Firebase" />
+  <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=postgres%2Csupabase%2Cmysql%2Cmongodb&theme=dark" />
+  <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=postgres%2Csupabase%2Cmysql%2Cmongodb&theme=light" />
+  <img height="42" src="https://skillicons.dev/icons?i=postgres%2Csupabase%2Cmysql%2Cmongodb&theme=dark" alt="PostgreSQL, Supabase, MySQL, MongoDB" />
 </picture>
 
 <p><strong>Cloud &amp; DevOps</strong></p>
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=aws%2Cgcp%2Cdocker%2Cterraform%2Cnginx%2Cvercel%2Cgithubactions&theme=dark" />
-  <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=aws%2Cgcp%2Cdocker%2Cterraform%2Cnginx%2Cvercel%2Cgithubactions&theme=light" />
-  <img height="42" src="https://skillicons.dev/icons?i=aws%2Cgcp%2Cdocker%2Cterraform%2Cnginx%2Cvercel%2Cgithubactions&theme=dark" alt="AWS, Google Cloud, Docker, Terraform, Nginx, Vercel, GitHub Actions" />
+  <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=aws%2Cgcp%2Cdocker%2Cterraform&theme=dark" />
+  <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=aws%2Cgcp%2Cdocker%2Cterraform&theme=light" />
+  <img height="42" src="https://skillicons.dev/icons?i=aws%2Cgcp%2Cdocker%2Cterraform&theme=dark" alt="AWS, Google Cloud, Docker, Terraform" />
 </picture>
 
 <p><strong>Developer Tools</strong></p>
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=git%2Cgithub%2Clinux%2Ckali%2Cnpm%2Cvitest&theme=dark" />
-  <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=git%2Cgithub%2Clinux%2Ckali%2Cnpm%2Cvitest&theme=light" />
-  <img height="42" src="https://skillicons.dev/icons?i=git%2Cgithub%2Clinux%2Ckali%2Cnpm%2Cvitest&theme=dark" alt="Git, GitHub, Linux, Kali Linux, npm, Vitest" />
+  <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=git%2Cgithub%2Clinux%2Cvitest&theme=dark" />
+  <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=git%2Cgithub%2Clinux%2Cvitest&theme=light" />
+  <img height="42" src="https://skillicons.dev/icons?i=git%2Cgithub%2Clinux%2Cvitest&theme=dark" alt="Git, GitHub, Linux, Vitest" />
 </picture>
 
 </div>
