@@ -55,9 +55,9 @@ I'm **Samudyatha K Bhat**, a BCA student at **Chanakya University, Bengaluru**, 
 
 <p><strong>Programming Languages</strong></p>
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=py,ts,js,java,html,css,bash&theme=dark" />
-  <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=py,ts,js,java,html,css,bash&theme=light" />
-  <img height="42" src="https://skillicons.dev/icons?i=py,ts,js,java,html,css,bash&theme=dark" alt="Python, TypeScript, JavaScript, Java, HTML, CSS, Bash" />
+  <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=py,ts,js,java,html,css,bash,powershell,markdown&theme=dark" />
+  <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=py,ts,js,java,html,css,bash,powershell,markdown&theme=light" />
+  <img height="42" src="https://skillicons.dev/icons?i=py,ts,js,java,html,css,bash,powershell,markdown&theme=dark" alt="Python, TypeScript, JavaScript, Java, HTML, CSS, Bash, PowerShell, Markdown" />
 </picture>
 
 <p><strong>Frontend</strong></p>
@@ -74,11 +74,18 @@ I'm **Samudyatha K Bhat**, a BCA student at **Chanakya University, Bengaluru**, 
   <img height="42" src="https://skillicons.dev/icons?i=fastapi,django,flask,nodejs,express&theme=dark" alt="FastAPI, Django, Flask, Node.js, Express" />
 </picture>
 
+<p><strong>AI &amp; Machine Learning</strong></p>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=pytorch,sklearn&theme=dark" />
+  <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=pytorch,sklearn&theme=light" />
+  <img height="42" src="https://skillicons.dev/icons?i=pytorch,sklearn&theme=dark" alt="PyTorch, scikit-learn" />
+</picture>
+
 <p><strong>Databases</strong></p>
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=postgres,supabase,mysql,dynamodb,sqlite,firebase&theme=dark" />
-  <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=postgres,supabase,mysql,dynamodb,sqlite,firebase&theme=light" />
-  <img height="42" src="https://skillicons.dev/icons?i=postgres,supabase,mysql,dynamodb,sqlite,firebase&theme=dark" alt="PostgreSQL, Supabase, MySQL, DynamoDB, SQLite, Firebase" />
+  <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=postgres,supabase,mysql,mongodb,dynamodb,sqlite,firebase&theme=dark" />
+  <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=postgres,supabase,mysql,mongodb,dynamodb,sqlite,firebase&theme=light" />
+  <img height="42" src="https://skillicons.dev/icons?i=postgres,supabase,mysql,mongodb,dynamodb,sqlite,firebase&theme=dark" alt="PostgreSQL, Supabase, MySQL, MongoDB, DynamoDB, SQLite, Firebase" />
 </picture>
 
 <p><strong>Cloud &amp; DevOps</strong></p>
@@ -90,9 +97,9 @@ I'm **Samudyatha K Bhat**, a BCA student at **Chanakya University, Bengaluru**, 
 
 <p><strong>Developer Tools</strong></p>
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=git,github,linux,vitest&theme=dark" />
-  <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=git,github,linux,vitest&theme=light" />
-  <img height="42" src="https://skillicons.dev/icons?i=git,github,linux,vitest&theme=dark" alt="Git, GitHub, Linux, Vitest" />
+  <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=git,github,linux,kali,npm,vitest&theme=dark" />
+  <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=git,github,linux,kali,npm,vitest&theme=light" />
+  <img height="42" src="https://skillicons.dev/icons?i=git,github,linux,kali,npm,vitest&theme=dark" alt="Git, GitHub, Linux, Kali Linux, npm, Vitest" />
 </picture>
 
 </div>
