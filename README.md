@@ -32,16 +32,9 @@
 
 ## About Me
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./assets/coder-girl-dark.svg" />
-  <source media="(prefers-color-scheme: light)" srcset="./assets/coder-girl-light.svg" />
-  <img align="right" width="380" alt="Animated girl with headphones and glasses coding on a desktop and laptop" src="./assets/coder-girl-dark.svg" />
-</picture>
-
 I'm **Samudyatha K Bhat**, a BCA student at **Chanakya University, Bengaluru**, building full-stack and AI-powered applications.  
 I enjoy contributing to open source, exploring cloud and security fundamentals, and shipping practical software for real-world problems.
 
-<br clear="right" />
 <br />
 
 <img src="./assets/divider.svg" width="100%" alt="" />
