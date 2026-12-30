@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 96" width="1200" height="96" role="img" aria-label="Footer wave banner">
+  <defs>
+    <linearGradient id="wave-1-l" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#0284c7" stop-opacity="0.16" />
+      <stop offset="50%" stop-color="#4f46e5" stop-opacity="0.14" />
+      <stop offset="100%" stop-color="#7c3aed" stop-opacity="0.16" />
+    </linearGradient>
+    <linearGradient id="wave-2-l" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#0284c7" stop-opacity="0.28" />
+      <stop offset="50%" stop-color="#2563eb" stop-opacity="0.24" />
+      <stop offset="100%" stop-color="#7c3aed" stop-opacity="0.28" />
+    </linearGradient>
+    <linearGradient id="wave-stroke-l" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#0284c7" stop-opacity="0" />
+      <stop offset="30%" stop-color="#0284c7" stop-opacity="0.7" />
+      <stop offset="70%" stop-color="#7c3aed" stop-opacity="0.7" />
+      <stop offset="100%" stop-color="#7c3aed" stop-opacity="0" />
+    </linearGradient>
+  </defs>
+
+  <path d="M0,48 C200,12 420,84 640,44 C860,6 1040,68 1200,36 L1200,96 L0,96 Z" fill="url(#wave-1-l)">
+    <animate attributeName="d" dur="10s" repeatCount="indefinite"
+      values="M0,48 C200,12 420,84 640,44 C860,6 1040,68 1200,36 L1200,96 L0,96 Z;
+              M0,36 C240,76 460,12 680,52 C900,88 1060,20 1200,48 L1200,96 L0,96 Z;
+              M0,48 C200,12 420,84 640,44 C860,6 1040,68 1200,36 L1200,96 L0,96 Z" />
+  </path>
+
+  <path d="M0,62 C260,30 480,88 740,56 C960,30 1090,72 1200,52 L1200,96 L0,96 Z" fill="url(#wave-2-l)">
+    <animate attributeName="d" dur="8s" repeatCount="indefinite"
+      values="M0,62 C260,30 480,88 740,56 C960,30 1090,72 1200,52 L1200,96 L0,96 Z;
+              M0,54 C240,86 500,26 760,64 C980,86 1100,34 1200,58 L1200,96 L0,96 Z;
+              M0,62 C260,30 480,88 740,56 C960,30 1090,72 1200,52 L1200,96 L0,96 Z" />
+  </path>
+
+  <path d="M0,62 C260,30 480,88 740,56 C960,30 1090,72 1200,52" fill="none" stroke="url(#wave-stroke-l)" stroke-width="1.5">
+    <animate attributeName="d" dur="8s" repeatCount="indefinite"
+      values="M0,62 C260,30 480,88 740,56 C960,30 1090,72 1200,52;
+              M0,54 C240,86 500,26 760,64 C980,86 1100,34 1200,58;
+              M0,62 C260,30 480,88 740,56 C960,30 1090,72 1200,52" />
+  </path>
+</svg>
