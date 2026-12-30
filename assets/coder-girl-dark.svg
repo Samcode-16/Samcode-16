@@ -1,0 +1,348 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 580 360" width="580" height="360" role="img" aria-label="Animated girl wearing headphones and glasses coding on a desktop and laptop">
+  <defs>
+    <linearGradient id="cg-bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#070d1b" />
+      <stop offset="55%" stop-color="#0c152b" />
+      <stop offset="100%" stop-color="#15102d" />
+    </linearGradient>
+
+    <radialGradient id="cg-glow-cyan" cx="34%" cy="44%" r="48%">
+      <stop offset="0%" stop-color="#22d3ee" stop-opacity="0.22" />
+      <stop offset="100%" stop-color="#22d3ee" stop-opacity="0" />
+    </radialGradient>
+
+    <radialGradient id="cg-glow-purple" cx="72%" cy="40%" r="42%">
+      <stop offset="0%" stop-color="#a78bfa" stop-opacity="0.22" />
+      <stop offset="100%" stop-color="#a78bfa" stop-opacity="0" />
+    </radialGradient>
+
+    <linearGradient id="cg-desk-top" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#1e293b" />
+      <stop offset="100%" stop-color="#0f172a" />
+    </linearGradient>
+
+    <linearGradient id="cg-screen" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#082f49" />
+      <stop offset="100%" stop-color="#0b1120" />
+    </linearGradient>
+
+    <linearGradient id="cg-hoodie" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#4338ca" />
+      <stop offset="55%" stop-color="#312e81" />
+      <stop offset="100%" stop-color="#1e1b4b" />
+    </linearGradient>
+
+    <linearGradient id="cg-hair" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#1e293b" />
+      <stop offset="100%" stop-color="#080c17" />
+    </linearGradient>
+
+    <linearGradient id="cg-border" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#22d3ee" stop-opacity="0.45" />
+      <stop offset="50%" stop-color="#3b82f6" stop-opacity="0.18" />
+      <stop offset="100%" stop-color="#a78bfa" stop-opacity="0.45" />
+    </linearGradient>
+
+    <clipPath id="cg-clip">
+      <rect x="1" y="1" width="578" height="358" rx="18" ry="18" />
+    </clipPath>
+  </defs>
+
+  <g clip-path="url(#cg-clip)">
+    <!-- Background & ambient glows -->
+    <rect width="580" height="360" fill="url(#cg-bg)" />
+    <rect width="580" height="360" fill="url(#cg-glow-cyan)">
+      <animate attributeName="opacity" values="0.82;1;0.82" dur="4.2s" repeatCount="indefinite" />
+    </rect>
+    <rect width="580" height="360" fill="url(#cg-glow-purple)">
+      <animate attributeName="opacity" values="1;0.76;1" dur="5.8s" repeatCount="indefinite" />
+    </rect>
+
+    <!-- Subtle grid -->
+    <g stroke="#94a3b8" stroke-opacity="0.06" stroke-width="1">
+      <line x1="0" y1="60" x2="580" y2="60" />
+      <line x1="0" y1="120" x2="580" y2="120" />
+      <line x1="0" y1="180" x2="580" y2="180" />
+      <line x1="115" y1="0" x2="115" y2="270" />
+      <line x1="230" y1="0" x2="230" y2="270" />
+      <line x1="345" y1="0" x2="345" y2="270" />
+      <line x1="460" y1="0" x2="460" y2="270" />
+    </g>
+
+    <!-- Floating music notes -->
+    <g font-family="'Segoe UI', Arial, sans-serif" font-weight="700" fill="#22d3ee">
+      <text x="488" y="96" font-size="16" opacity="0">♪
+        <animate attributeName="y" values="102;58;42" dur="3.6s" repeatCount="indefinite" />
+        <animate attributeName="x" values="488;502;512" dur="3.6s" repeatCount="indefinite" />
+        <animate attributeName="opacity" values="0;0.9;0" dur="3.6s" repeatCount="indefinite" />
+      </text>
+      <text x="506" y="114" font-size="13" fill="#a78bfa" opacity="0">♫
+        <animate attributeName="y" values="118;74;56" dur="4.2s" begin="1.4s" repeatCount="indefinite" />
+        <animate attributeName="x" values="506;520;528" dur="4.2s" begin="1.4s" repeatCount="indefinite" />
+        <animate attributeName="opacity" values="0;0.85;0" dur="4.2s" begin="1.4s" repeatCount="indefinite" />
+      </text>
+    </g>
+
+    <!-- Angled floor plane -->
+    <polygon points="0,292 580,236 580,360 0,360" fill="#050a14" />
+
+    <!-- Desk surface & front bevel (angled isometric perspective) -->
+    <polygon points="22,258 342,216 490,276 150,330" fill="url(#cg-desk-top)" stroke="#38bdf8" stroke-opacity="0.24" stroke-width="1" />
+    <polygon points="22,258 150,330 150,342 22,270" fill="#0a1020" />
+    <polygon points="150,330 490,276 490,288 150,342" fill="#060c18" />
+    <!-- Subtle desk edge glow -->
+    <line x1="22" y1="258" x2="150" y2="330" stroke="#22d3ee" stroke-opacity="0.32" stroke-width="1.2" />
+
+    <!-- Soft screen light reflection on desk -->
+    <polygon points="78,252 246,232 288,256 126,282" fill="#22d3ee" fill-opacity="0.08">
+      <animate attributeName="opacity" values="0.06;0.13;0.06" dur="3.8s" repeatCount="indefinite" />
+    </polygon>
+
+    <!-- ======================== -->
+    <!-- DESKTOP MONITOR (LEFT)   -->
+    <!-- ======================== -->
+    <g>
+      <polygon points="130,224 150,222 156,244 126,247" fill="#1e293b" />
+      <polygon points="106,245 170,238 180,245 116,253" fill="#0f172a" stroke="#334155" stroke-width="0.8" />
+
+      <polygon points="44,108 228,82 232,208 48,236" fill="#091122" stroke="#22d3ee" stroke-opacity="0.48" stroke-width="1.4" />
+      <polygon points="52,116 221,92 225,200 56,226" fill="url(#cg-screen)" />
+
+      <!-- Window controls -->
+      <circle cx="66" cy="126" r="2.3" fill="#f43f5e" />
+      <circle cx="75" cy="124.7" r="2.3" fill="#f59e0b" />
+      <circle cx="84" cy="123.4" r="2.3" fill="#22c55e" />
+
+      <!-- Animated typing code lines -->
+      <g transform="matrix(0.99,-0.14,0.03,0.99,64,141)">
+        <rect x="0" y="0" width="52" height="4" rx="2" fill="#a78bfa" />
+        <rect x="58" y="0" width="38" height="4" rx="2" fill="#22d3ee" />
+
+        <rect x="10" y="12" width="44" height="4" rx="2" fill="#38bdf8">
+          <animate attributeName="width" values="12;66;66;12" dur="3.4s" repeatCount="indefinite" />
+        </rect>
+        <rect x="10" y="24" width="76" height="4" rx="2" fill="#67e8f9" fill-opacity="0.88">
+          <animate attributeName="width" values="20;96;96;20" dur="4.2s" repeatCount="indefinite" />
+        </rect>
+        <rect x="20" y="36" width="60" height="4" rx="2" fill="#c4b5fd">
+          <animate attributeName="width" values="16;72;72;16" dur="2.9s" repeatCount="indefinite" />
+        </rect>
+        <rect x="10" y="48" width="36" height="4" rx="2" fill="#38bdf8" fill-opacity="0.72" />
+        <rect x="52" y="48" width="58" height="4" rx="2" fill="#22d3ee">
+          <animate attributeName="width" values="8;68;68;8" dur="3.8s" repeatCount="indefinite" />
+        </rect>
+        <rect x="124" y="47" width="4" height="7" rx="1" fill="#22d3ee">
+          <animate attributeName="opacity" values="1;0;1" dur="0.9s" repeatCount="indefinite" />
+        </rect>
+
+        <!-- Mini animated bar chart -->
+        <rect x="0" y="62" width="136" height="1" fill="#334155" />
+        <rect x="4" y="70" width="12" height="10" rx="1.5" fill="#0ea5e9" fill-opacity="0.7">
+          <animate attributeName="height" values="8;14;10;8" dur="2.6s" repeatCount="indefinite" />
+        </rect>
+        <rect x="22" y="67" width="12" height="13" rx="1.5" fill="#22d3ee" fill-opacity="0.8">
+          <animate attributeName="height" values="13;7;14;13" dur="3.1s" repeatCount="indefinite" />
+        </rect>
+        <rect x="40" y="69" width="12" height="11" rx="1.5" fill="#a78bfa" fill-opacity="0.8">
+          <animate attributeName="height" values="11;15;8;11" dur="2.3s" repeatCount="indefinite" />
+        </rect>
+        <rect x="58" y="66" width="12" height="14" rx="1.5" fill="#38bdf8" fill-opacity="0.85">
+          <animate attributeName="height" values="14;9;15;14" dur="2.8s" repeatCount="indefinite" />
+        </rect>
+        <rect x="86" y="68" width="46" height="3.5" rx="1.7" fill="#64748b" />
+        <rect x="86" y="75" width="32" height="3.5" rx="1.7" fill="#22d3ee" fill-opacity="0.65" />
+      </g>
+    </g>
+
+    <!-- ======================== -->
+    <!-- LAPTOP (CENTER)          -->
+    <!-- ======================== -->
+    <g>
+      <polygon points="240,140 332,127 336,204 244,217" fill="#0b1326" stroke="#a78bfa" stroke-opacity="0.52" stroke-width="1.3" />
+      <polygon points="246,146 326,135 329,198 249,210" fill="url(#cg-screen)" />
+      <!-- Animated donut chart -->
+      <g transform="translate(287,168)">
+        <circle cx="0" cy="0" r="14" fill="none" stroke="#1e3a5f" stroke-width="5" />
+        <circle cx="0" cy="0" r="14" fill="none" stroke="#22d3ee" stroke-width="5" stroke-dasharray="48 40" stroke-linecap="round">
+          <animateTransform attributeName="transform" type="rotate" from="0 0 0" to="360 0 0" dur="10s" repeatCount="indefinite" />
+        </circle>
+        <circle cx="0" cy="0" r="14" fill="none" stroke="#a78bfa" stroke-width="5" stroke-dasharray="20 68" stroke-dashoffset="-48" stroke-linecap="round" />
+      </g>
+      <rect x="256" y="194" width="36" height="3" rx="1.5" fill="#22d3ee" fill-opacity="0.7" transform="rotate(-8 256 194)" />
+      <rect x="256" y="200" width="22" height="2.8" rx="1.4" fill="#c4b5fd" fill-opacity="0.65" transform="rotate(-8 256 200)" />
+
+      <!-- Laptop base -->
+      <polygon points="244,217 336,204 366,224 274,239" fill="#1e293b" stroke="#475569" stroke-width="0.9" />
+      <polygon points="266,221 330,212 346,222 282,232" fill="#0f172a" />
+    </g>
+
+    <!-- Coffee mug with rising steam -->
+    <g transform="translate(58,236)">
+      <ellipse cx="10" cy="24" rx="10" ry="3" fill="#020617" fill-opacity="0.5" />
+      <rect x="2" y="8" width="16" height="16" rx="3" fill="#e2e8f0" />
+      <path d="M18,11 C24,11 24,21 18,21" fill="none" stroke="#e2e8f0" stroke-width="2.4" />
+      <ellipse cx="10" cy="8.5" rx="8" ry="2.2" fill="#38bdf8" fill-opacity="0.7" />
+      <path d="M7,4 C5,-1 9,-4 7,-9" fill="none" stroke="#cbd5e1" stroke-width="1.3" stroke-linecap="round" opacity="0">
+        <animate attributeName="opacity" values="0;0.55;0" dur="2.8s" repeatCount="indefinite" />
+        <animateTransform attributeName="transform" type="translate" values="0,3;0,-6" dur="2.8s" repeatCount="indefinite" />
+      </path>
+      <path d="M13,3 C11,-2 15,-6 13,-10" fill="none" stroke="#a5f3fc" stroke-width="1.2" stroke-linecap="round" opacity="0">
+        <animate attributeName="opacity" values="0;0.45;0" dur="3.4s" begin="1s" repeatCount="indefinite" />
+        <animateTransform attributeName="transform" type="translate" values="0,4;0,-6" dur="3.4s" begin="1s" repeatCount="indefinite" />
+      </path>
+    </g>
+
+    <!-- Smartphone -->
+    <polygon points="98,284 128,279 144,288 114,294" fill="#091122" stroke="#64748b" stroke-width="1" />
+    <circle cx="122" cy="285" r="1.4" fill="#22d3ee">
+      <animate attributeName="opacity" values="0.3;1;0.3" dur="2.2s" repeatCount="indefinite" />
+    </circle>
+
+    <!-- External mechanical keyboard -->
+    <polygon points="154,264 268,247 298,264 184,283" fill="#0f172a" stroke="#22d3ee" stroke-opacity="0.5" stroke-width="1" />
+    <g stroke="#22d3ee" stroke-width="2.1" stroke-linecap="round">
+      <line x1="170" y1="265" x2="262" y2="251" stroke-opacity="0.35" stroke-dasharray="6 4" />
+      <line x1="178" y1="270" x2="272" y2="256" stroke-opacity="0.4" stroke-dasharray="7 4" />
+      <line x1="188" y1="275" x2="278" y2="262" stroke-opacity="0.3" stroke-dasharray="5 5" />
+    </g>
+    <!-- Active key press glow -->
+    <circle cx="204" cy="264" r="4.5" fill="#22d3ee" opacity="0">
+      <animate attributeName="opacity" values="0;0.75;0" dur="0.7s" repeatCount="indefinite" />
+    </circle>
+    <circle cx="240" cy="258" r="4.5" fill="#a78bfa" opacity="0">
+      <animate attributeName="opacity" values="0;0.75;0" dur="0.7s" begin="0.35s" repeatCount="indefinite" />
+    </circle>
+
+    <!-- Mouse pad & wireless mouse -->
+    <polygon points="300,252 348,244 366,255 318,264" fill="#1e1b4b" fill-opacity="0.7" />
+    <ellipse cx="334" cy="252" rx="9" ry="5.5" transform="rotate(-12 334 252)" fill="#0f172a" stroke="#38bdf8" stroke-opacity="0.65" stroke-width="1" />
+
+    <!-- ======================== -->
+    <!-- GIRL CHARACTER (SEATED)  -->
+    <!-- ======================== -->
+    <g>
+      <!-- Ergonomic desk chair extending cleanly to bottom edge -->
+      <path d="M472,186 C508,186 528,216 526,262 L516,360 L432,360 L440,256 C442,212 454,186 472,186 Z" fill="#111827" stroke="#334155" stroke-width="1.3" />
+      <!-- Subtle cyan rim on chair -->
+      <path d="M472,188 C504,188 524,216 524,258" fill="none" stroke="#a78bfa" stroke-opacity="0.28" stroke-width="1.4" />
+
+      <!-- Flowing ponytail (gentle sway) -->
+      <g>
+        <animateTransform attributeName="transform" type="rotate" values="-2 476 128;3 476 128;-2 476 128" dur="2.5s" repeatCount="indefinite" />
+        <path d="M472,120 C504,114 528,140 520,184 C516,204 506,216 496,222 C502,198 498,176 488,158 C482,146 472,138 468,132 Z" fill="url(#cg-hair)" />
+        <ellipse cx="475" cy="128" rx="5.5" ry="7.8" transform="rotate(-18 475 128)" fill="#22d3ee" />
+      </g>
+
+      <!-- Subtle breathing / music-bobbing torso + head -->
+      <g>
+        <animateTransform attributeName="transform" type="translate" values="0,0;0,-2;0,0" dur="2.5s" repeatCount="indefinite" />
+
+        <!-- Hoodie torso extending seamlessly to bottom edge (never floating!) -->
+        <path d="M396,210 C422,192 476,196 492,228 L504,360 L372,360 L376,250 C378,228 386,218 396,210 Z" fill="url(#cg-hoodie)" stroke="#6366f1" stroke-opacity="0.3" stroke-width="1" />
+        <!-- Soft left shoulder lighting from monitors -->
+        <path d="M396,210 C386,220 380,236 378,266 L390,264 C392,238 400,222 414,210 Z" fill="#22d3ee" fill-opacity="0.14" />
+        <!-- Collar & drawstrings -->
+        <path d="M412,202 C430,214 452,212 464,198" fill="none" stroke="#4f46e5" stroke-width="4.5" stroke-linecap="round" />
+        <line x1="418" y1="214" x2="412" y2="244" stroke="#22d3ee" stroke-opacity="0.78" stroke-width="1.8" stroke-linecap="round" />
+        <line x1="432" y1="215" x2="430" y2="240" stroke="#c4b5fd" stroke-opacity="0.75" stroke-width="1.8" stroke-linecap="round" />
+
+        <!-- Neck & soft chin shadow -->
+        <path d="M424,174 L446,174 L450,206 L422,206 Z" fill="#f1b898" />
+        <path d="M423,174 C430,186 440,188 447,182 L446,174 Z" fill="#d99672" fill-opacity="0.55" />
+
+        <!-- Head (3/4 view facing left toward desktop & laptop) -->
+        <ellipse cx="432" cy="144" rx="33" ry="36" fill="#f6c7ab" />
+
+        <!-- Soft blush -->
+        <ellipse cx="408" cy="154" rx="5.2" ry="2.8" fill="#f43f5e" fill-opacity="0.2" />
+        <ellipse cx="436" cy="155" rx="4.5" ry="2.4" fill="#f43f5e" fill-opacity="0.16" />
+
+        <!-- Subtle nose & gentle smile -->
+        <path d="M416,144 L412,150 L417,151" fill="none" stroke="#c88664" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" />
+        <path d="M415,160 C420,164 426,164 430,160" fill="none" stroke="#b56e52" stroke-width="1.6" stroke-linecap="round" />
+
+        <!-- Both eyes blinking behind specs -->
+        <g fill="#0f172a">
+          <ellipse cx="407" cy="142" rx="2.7" ry="3.3">
+            <animate attributeName="ry" values="3.3;3.3;0.4;3.3;3.3" dur="4.4s" keyTimes="0;0.9;0.94;0.97;1" repeatCount="indefinite" />
+          </ellipse>
+          <ellipse cx="426" cy="142" rx="3" ry="3.5">
+            <animate attributeName="ry" values="3.5;3.5;0.4;3.5;3.5" dur="4.4s" keyTimes="0;0.9;0.94;0.97;1" repeatCount="indefinite" />
+          </ellipse>
+        </g>
+        <circle cx="406.2" cy="140.8" r="0.9" fill="#ffffff" />
+        <circle cx="425" cy="140.8" r="1.1" fill="#ffffff" />
+
+        <!-- SLEEK GLASSES / SPECS -->
+        <g fill="#22d3ee" fill-opacity="0.12" stroke="#0f172a" stroke-width="2">
+          <rect x="398" y="134" width="16" height="14" rx="5.5" />
+          <rect x="418" y="134" width="17" height="14" rx="5.5" />
+        </g>
+        <line x1="414" y1="140" x2="418" y2="140" stroke="#0f172a" stroke-width="2" />
+        <line x1="435" y1="140" x2="452" y2="138" stroke="#0f172a" stroke-width="1.8" />
+        <!-- Lens glare -->
+        <line x1="402" y1="144" x2="408" y2="137" stroke="#e0f2fe" stroke-opacity="0.75" stroke-width="1.4" stroke-linecap="round" />
+        <line x1="422" y1="144" x2="429" y2="137" stroke="#e0f2fe" stroke-opacity="0.7" stroke-width="1.4" stroke-linecap="round" />
+
+        <!-- Hair crown & soft bangs -->
+        <path d="M399,134 C400,108 424,99 448,105 C470,111 477,134 468,160 C462,174 452,176 446,174 C450,158 450,144 446,132 C434,124 416,123 399,134 Z" fill="url(#cg-hair)" />
+        <path d="M401,132 C406,115 422,109 438,113 C424,117 412,123 401,132 Z" fill="#334155" fill-opacity="0.45" />
+
+        <!-- OVER-EAR HEADPHONES -->
+        <path d="M418,106 C436,92 462,98 466,128" fill="none" stroke="#1e293b" stroke-width="7.5" stroke-linecap="round" />
+        <path d="M418,106 C436,92 462,98 466,128" fill="none" stroke="#475569" stroke-width="1.8" stroke-linecap="round" />
+        <ellipse cx="456" cy="144" rx="12" ry="15" fill="#0f172a" stroke="#334155" stroke-width="2" />
+        <ellipse cx="456" cy="144" rx="7.5" ry="10" fill="none" stroke="#22d3ee" stroke-width="2.4">
+          <animate attributeName="stroke" values="#22d3ee;#a78bfa;#22d3ee" dur="4s" repeatCount="indefinite" />
+          <animate attributeName="stroke-opacity" values="0.65;1;0.65" dur="2s" repeatCount="indefinite" />
+        </ellipse>
+        <ellipse cx="456" cy="144" rx="3.2" ry="4.5" fill="#22d3ee" fill-opacity="0.42">
+          <animate attributeName="fill" values="#22d3ee;#a78bfa;#22d3ee" dur="4s" repeatCount="indefinite" />
+        </ellipse>
+      </g>
+
+      <!-- ======================== -->
+      <!-- ARTICULATED TYPING ARMS  -->
+      <!-- ======================== -->
+      <!-- Far (left) arm: shoulder → elbow → forearm → hand on keyboard -->
+      <g>
+        <animateTransform attributeName="transform" type="translate" values="0,0;-1,-3;0,1;-2,-2;0,0" dur="0.92s" repeatCount="indefinite" />
+        <!-- Upper arm -->
+        <path d="M396,222 L352,254 L360,266 L406,238 Z" fill="#27246b" />
+        <!-- Forearm -->
+        <path d="M354,254 L238,256 L242,268 L358,266 Z" fill="#f1b898" />
+        <!-- Hand & tapping fingers -->
+        <ellipse cx="232" cy="260" rx="11" ry="6" transform="rotate(-8 232 260)" fill="#f6c7ab" />
+        <circle cx="222" cy="261" r="2.8" fill="#f6c7ab">
+          <animate attributeName="cy" values="261;264;260;261" dur="0.44s" repeatCount="indefinite" />
+        </circle>
+        <circle cx="228" cy="259" r="2.8" fill="#f6c7ab">
+          <animate attributeName="cy" values="259;262;258;259" dur="0.52s" begin="0.16s" repeatCount="indefinite" />
+        </circle>
+      </g>
+
+      <!-- Near (right) arm: natural bent elbow → forearm → hand on keyboard -->
+      <g>
+        <animateTransform attributeName="transform" type="translate" values="0,0;0,2;-1,-3;1,-1;0,0" dur="0.82s" begin="0.2s" repeatCount="indefinite" />
+        <!-- Upper arm sleeve -->
+        <path d="M452,226 C462,254 452,282 426,288 L412,268 C428,264 432,250 426,226 Z" fill="#312e81" stroke="#6366f1" stroke-opacity="0.32" stroke-width="0.9" />
+        <!-- Sleeve reaching toward forearm -->
+        <path d="M424,264 L368,268 L370,286 L426,288 Z" fill="#312e81" />
+        <!-- Cyan wrist cuff -->
+        <path d="M368,268 L370,286" stroke="#22d3ee" stroke-opacity="0.72" stroke-width="3.2" stroke-linecap="round" />
+        <!-- Forearm -->
+        <path d="M368,270 L264,266 L266,280 L370,285 Z" fill="#f6c7ab" />
+        <!-- Hand & tapping fingers -->
+        <ellipse cx="258" cy="272" rx="12" ry="6.2" transform="rotate(-10 258 272)" fill="#f6c7ab" />
+        <circle cx="247" cy="273" r="3" fill="#f6c7ab">
+          <animate attributeName="cy" values="273;277;272;273" dur="0.4s" begin="0.1s" repeatCount="indefinite" />
+        </circle>
+        <circle cx="254" cy="271" r="3" fill="#f6c7ab">
+          <animate attributeName="cy" values="271;275;270;271" dur="0.48s" begin="0.26s" repeatCount="indefinite" />
+        </circle>
+      </g>
+    </g>
+  </g>
+
+  <rect x="1" y="1" width="578" height="358" rx="18" ry="18" fill="none" stroke="url(#cg-border)" stroke-width="1.2" />
+</svg>

@@ -4,7 +4,7 @@
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="./assets/hero-dark.svg" />
   <source media="(prefers-color-scheme: light)" srcset="./assets/hero-light.svg" />
-  <img alt="Samudyatha K Bhat — Full Stack Developer" src="./assets/hero-dark.svg" width="100%" />
+  <img alt="Samudyatha K Bhat" src="./assets/hero-dark.svg" width="100%" />
 </picture>
 
 <br />
@@ -21,14 +21,7 @@
   that turn messy, real-world problems into calm, practical software.
 </p>
 
-<!-- SOCIAL LINKS & VISITOR COUNTER -->
-<p>
-  <a href="https://github.com/Samcode-16"><img src="https://img.shields.io/badge/GitHub-Samcode--16-0b1224?style=for-the-badge&logo=github&logoColor=22d3ee" alt="GitHub" /></a>
-  <a href="https://www.linkedin.com/in/samudyatha-k-bhat-s2716432s/"><img src="https://img.shields.io/badge/in-LinkedIn-0b1224?style=for-the-badge&labelColor=0a66c2" alt="LinkedIn" /></a>
-  <a href="https://my-portfolio-alpha-ten-99.vercel.app"><img src="https://img.shields.io/badge/Portfolio-Live_Site-0b1224?style=for-the-badge&logo=vercel&logoColor=a78bfa" alt="Portfolio" /></a>
-  <a href="mailto:samudyathakbhat@gmail.com"><img src="https://img.shields.io/badge/Email-Say_Hello-0b1224?style=for-the-badge&logo=gmail&logoColor=22d3ee" alt="Email" /></a>
-</p>
-
+<!-- VISITOR COUNTER -->
 <img src="https://komarev.com/ghpvc/?username=Samcode-16&label=PROFILE+VIEWS&color=0284c7&style=flat-square&labelColor=0b1224" alt="Profile views" />
 
 </div>
@@ -39,12 +32,19 @@
 
 ## About Me
 
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/coder-girl-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="./assets/coder-girl-light.svg" />
+  <img align="right" width="380" alt="Animated girl with headphones and glasses coding on a desktop and laptop" src="./assets/coder-girl-dark.svg" />
+</picture>
+
 I'm **Samudyatha K Bhat**, a BCA student at **Chanakya University, Bengaluru**, focused on **full-stack development** and **AI systems**. I enjoy building systems where deterministic engineering and LLMs reinforce each other — from stateful multi-agent workflows and hybrid RAG pipelines to clean APIs and cloud deployments.
 
 - **What I build:** Practical, socially impactful apps across multilingual accessibility, maternal health workflows, air-quality guidance, civic navigation, and developer tooling.
 - **How I work:** Grounded outputs, validation schemas, automated tests, and honest iteration — my GitHub bio says it best: *"My commit history tells a story of trial, error, and eventual success."*
 - **Community & curiosity:** I contribute to open-source repositories, explore cloud infrastructure and cybersecurity fundamentals, and keep learning in public.
 
+<br clear="right" />
 <br />
 
 <img src="./assets/divider.svg" width="100%" alt="" />
@@ -52,11 +52,49 @@ I'm **Samudyatha K Bhat**, a BCA student at **Chanakya University, Bengaluru**, 
 ## Tech Stack
 
 <div align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=py,ts,js,java,react,nextjs,tailwind,fastapi,django,nodejs,express,postgres,supabase,mysql,sqlite,aws,gcp,docker,terraform,git&perline=10&theme=dark" />
-    <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=py,ts,js,java,react,nextjs,tailwind,fastapi,django,nodejs,express,postgres,supabase,mysql,sqlite,aws,gcp,docker,terraform,git&perline=10&theme=light" />
-    <img src="https://skillicons.dev/icons?i=py,ts,js,java,react,nextjs,tailwind,fastapi,django,nodejs,express,postgres,supabase,mysql,sqlite,aws,gcp,docker,terraform,git&perline=10&theme=dark" alt="Python, TypeScript, JavaScript, Java, React, Next.js, Tailwind CSS, FastAPI, Django, Node.js, Express, PostgreSQL, Supabase, MySQL, SQLite, AWS, Google Cloud, Docker, Terraform, Git" />
-  </picture>
+
+<p><strong>Programming Languages</strong></p>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=py,ts,js,java,html,css,bash&theme=dark" />
+  <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=py,ts,js,java,html,css,bash&theme=light" />
+  <img height="42" src="https://skillicons.dev/icons?i=py,ts,js,java,html,css,bash&theme=dark" alt="Python, TypeScript, JavaScript, Java, HTML, CSS, Bash" />
+</picture>
+
+<p><strong>Frontend</strong></p>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=react,nextjs,vite,tailwind&theme=dark" />
+  <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=react,nextjs,vite,tailwind&theme=light" />
+  <img height="42" src="https://skillicons.dev/icons?i=react,nextjs,vite,tailwind&theme=dark" alt="React, Next.js, Vite, Tailwind CSS" />
+</picture>
+
+<p><strong>Backend</strong></p>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=fastapi,django,flask,nodejs,express&theme=dark" />
+  <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=fastapi,django,flask,nodejs,express&theme=light" />
+  <img height="42" src="https://skillicons.dev/icons?i=fastapi,django,flask,nodejs,express&theme=dark" alt="FastAPI, Django, Flask, Node.js, Express" />
+</picture>
+
+<p><strong>Databases</strong></p>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=postgres,supabase,mysql,dynamodb,sqlite,firebase&theme=dark" />
+  <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=postgres,supabase,mysql,dynamodb,sqlite,firebase&theme=light" />
+  <img height="42" src="https://skillicons.dev/icons?i=postgres,supabase,mysql,dynamodb,sqlite,firebase&theme=dark" alt="PostgreSQL, Supabase, MySQL, DynamoDB, SQLite, Firebase" />
+</picture>
+
+<p><strong>Cloud &amp; DevOps</strong></p>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=aws,gcp,docker,terraform,nginx,vercel,githubactions&theme=dark" />
+  <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=aws,gcp,docker,terraform,nginx,vercel,githubactions&theme=light" />
+  <img height="42" src="https://skillicons.dev/icons?i=aws,gcp,docker,terraform,nginx,vercel,githubactions&theme=dark" alt="AWS, Google Cloud, Docker, Terraform, Nginx, Vercel, GitHub Actions" />
+</picture>
+
+<p><strong>Developer Tools</strong></p>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=git,github,linux,vitest&theme=dark" />
+  <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=git,github,linux,vitest&theme=light" />
+  <img height="42" src="https://skillicons.dev/icons?i=git,github,linux,vitest&theme=dark" alt="Git, GitHub, Linux, Vitest" />
+</picture>
+
 </div>
 
 <br />
@@ -148,16 +186,20 @@ Collaborating across community repositories through UI/UX improvements, bug fixe
 
 <br />
 
+<img src="./assets/divider.svg" width="100%" alt="" />
+
+## Connect with Me
+
 <div align="center">
-
-<sub>Always happy to chat about full-stack development, AI systems, or open-source collaborations — reach out via <a href="https://www.linkedin.com/in/samudyatha-k-bhat-s2716432s/">LinkedIn</a> or <a href="mailto:samudyathakbhat@gmail.com">email</a>.</sub>
-
-<br /><br />
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./assets/footer-dark.svg" />
-  <source media="(prefers-color-scheme: light)" srcset="./assets/footer-light.svg" />
-  <img alt="" src="./assets/footer-dark.svg" width="100%" />
-</picture>
-
+  <br />
+  <a href="https://github.com/Samcode-16"><img src="./assets/icons/github.svg" width="44" height="44" alt="GitHub" /></a>&nbsp;&nbsp;&nbsp;&nbsp;
+  <a href="https://www.linkedin.com/in/samudyatha-k-bhat-s2716432s/"><img src="./assets/icons/linkedin.svg" width="44" height="44" alt="LinkedIn" /></a>&nbsp;&nbsp;&nbsp;&nbsp;
+  <a href="mailto:samudyathakbhat@gmail.com"><img src="./assets/icons/gmail.svg" width="44" height="44" alt="Gmail" /></a>&nbsp;&nbsp;&nbsp;&nbsp;
+  <a href="https://my-portfolio-alpha-ten-99.vercel.app"><img src="./assets/icons/portfolio.svg" width="44" height="44" alt="Portfolio" /></a>
+  <br /><br />
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/footer-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="./assets/footer-light.svg" />
+    <img alt="" src="./assets/footer-dark.svg" width="100%" />
+  </picture>
 </div>
