@@ -38,11 +38,8 @@
   <img align="right" width="380" alt="Animated girl with headphones and glasses coding on a desktop and laptop" src="./assets/coder-girl-dark.svg" />
 </picture>
 
-I'm **Samudyatha K Bhat**, a BCA student at **Chanakya University, Bengaluru**, focused on **full-stack development** and **AI systems**. I enjoy building systems where deterministic engineering and LLMs reinforce each other — from stateful multi-agent workflows and hybrid RAG pipelines to clean APIs and cloud deployments.
-
-- **What I build:** Practical, socially impactful apps across multilingual accessibility, maternal health workflows, air-quality guidance, civic navigation, and developer tooling.
-- **How I work:** Grounded outputs, validation schemas, automated tests, and honest iteration — my GitHub bio says it best: *"My commit history tells a story of trial, error, and eventual success."*
-- **Community & curiosity:** I contribute to open-source repositories, explore cloud infrastructure and cybersecurity fundamentals, and keep learning in public.
+I'm **Samudyatha K Bhat**, a BCA student at **Chanakya University, Bengaluru**, building full-stack and AI-powered applications.  
+I enjoy contributing to open source, exploring cloud and security fundamentals, and shipping practical software for real-world problems.
 
 <br clear="right" />
 <br />
